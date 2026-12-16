@@ -1,0 +1,21 @@
+/* doCaptcha for WordPress: spacing only. The widget itself lives in a Shadow Root and styles itself. */
+.docaptcha-wp {
+	margin: 0 0 16px;
+	max-width: 100%;
+}
+
+.docaptcha-wp--login,
+.docaptcha-wp--register,
+.docaptcha-wp--lostpassword {
+	margin: 4px 0 16px;
+}
+
+/* wp-login.php: the form is 272px wide inside its padding, the normal widget 296px. */
+.login .docaptcha-wp [data-docaptcha-mount] {
+	margin-left: -12px;
+	margin-right: -12px;
+}
+
+.docaptcha-wp__noscript {
+	font-size: 13px;
+}
